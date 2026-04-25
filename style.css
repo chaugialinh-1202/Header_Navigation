@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: rgb(43, 60, 79);
+  color: white;
+  height: 50px;
+  padding: 20px 0;
+}
+header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+header .logo {
+  float: left;
+  font-size: 24px;
+  line-height: 2px;
+  font-weight: bold;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+header .nav {
+  float: right;
+  list-style: none;
+  line-height: 50px;
+  margin: 0;
+  padding: 0;
+}
+header .nav li {
+  display: inline-block;
+  margin-left: 20px;
+}
+header .nav li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+header .nav li a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+.content {
+  padding: 40px 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+.content h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.content p {
+  color: #333;
+  line-height: 1.6;
+}/*# sourceMappingURL=style.css.map */
